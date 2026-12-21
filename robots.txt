@@ -1,0 +1,3 @@
+# Prototyp strony Mr Clip (v0.5). Przed publikacją ustalić, czy wersja robocza ma być indeksowana.
+User-agent: *
+Allow: /

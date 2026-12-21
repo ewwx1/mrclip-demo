@@ -1,0 +1,21 @@
+# Mr Clip
+
+> Mr Clip Sp. z o.o. z Jawczyc zaopatruje firmy w całej Warszawie i okolicach: artykuły biurowe, środki czystości, tonery i elektronikę, BHP, kawę i herbatę, wodę oraz przekąski. Jedno zamówienie, jedna faktura.
+
+To jest prototyp nowej strony (wersja robocza). Ceny i warunki dostawy są przykładowe i wymagają potwierdzenia przez firmę.
+
+## Strony
+
+- [Strona główna](/#start): oferta, gotowe zestawy, zalety, obszar dostaw
+- [Wszystkie produkty](/#produkty): katalog w siedmiu kategoriach, lista zamówienia
+- [Lista zamówienia](/#lista): wysyłka zamówienia, zapisane listy, zamów ponownie
+- [Zapytanie ofertowe](/#zapytanie): formularz oferty na stałe dostawy
+- [Warszawa](/#warszawa): dostawy do 18 dzielnic
+- [Ożarów Mazowiecki](/#ozarow): dostawy w gminie Ożarów
+- [Polityka prywatności](/#prywatnosc)
+
+## Kontakt
+
+- Telefon: 790 795 001 (pon–pt 8:00–16:00)
+- E-mail: BOK@mrclip.pl
+- Adres: ul. Poznańska 55, U.23, 05-850 Jawczyce
